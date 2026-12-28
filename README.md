@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
-  <img alt="Nguyễn Mạnh. Security engineer. I find the way in, then build what closes it." src="assets/hero-en-light.svg" width="100%">
+  <img alt="Nguyễn Mạnh, 0xManhNV. Security engineer. I find the way in, then build what closes it." src="assets/hero-en-light.svg" width="100%">
 </picture>
 </p>
 
@@ -9,7 +9,7 @@ English &nbsp;&nbsp; [Tiếng Việt](https://github.com/0xmanhnv/0xmanhnv/blob/
 
 Security engineer and builder. I work on offensive security and turn what I learn into tools that help defenders find, prove and close their real exposures.
 
-> Hãy chia sẻ những điều mình biết và học hỏi từ người khác những gì mình chưa biết!
+> Share what you know, and learn from others what you do not know yet.
 
 ## OpenCTEM
 

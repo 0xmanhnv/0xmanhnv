@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-vi-dark.svg">
-  <img alt="Nguyễn Mạnh. Kỹ sư bảo mật. Tìm ra lối vào, rồi xây thứ để khép nó lại." src="assets/hero-vi-light.svg" width="100%">
+  <img alt="Nguyễn Mạnh, 0xManhNV. Kỹ sư bảo mật. Tìm ra lối vào, rồi xây thứ để khép nó lại." src="assets/hero-vi-light.svg" width="100%">
 </picture>
 </p>
 

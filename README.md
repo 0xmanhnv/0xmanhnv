@@ -1,47 +1,42 @@
-<h2 align="left">Hi, I'm Mạnh 👋</h2>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
+  <img alt="Nguyễn Mạnh. Security engineer. I find the way in, then build what closes it." src="assets/hero-en-light.svg" width="100%">
+</picture>
+</p>
 
-**Security engineer and builder.** I work on offensive security and turn what I learn into tools that help defenders find, prove and close their real exposures.
+English &nbsp;&nbsp; [Tiếng Việt](https://github.com/0xmanhnv/0xmanhnv/blob/main/README.vi.md)
 
-*Kỹ sư bảo mật. Mình làm pentest, red team, và biến những gì học được thành công cụ giúp đội phòng thủ tìm ra, chứng minh và khép lại các lỗ hổng thật.*
+Security engineer and builder. I work on offensive security and turn what I learn into tools that help defenders find, prove and close their real exposures.
 
 > Hãy chia sẻ những điều mình biết và học hỏi từ người khác những gì mình chưa biết!
 
-### 🔁 What I'm building
+## OpenCTEM
 
-| | Project | What it is |
-|---|---|---|
-| <img src="https://github.com/openctemio.png" width="28" alt=""> | **[OpenCTEM](https://github.com/openctemio)** | Open-source Continuous Threat Exposure Management platform: attack surface discovery, risk-based prioritisation, validation and remediation in one loop. Self-hostable. |
-| <img src="https://github.com/exploopio.png" width="28" alt=""> | **[Exploop](https://github.com/exploopio)** | OpenCTEM as a managed service, with managed scanning and enterprise add-ons. Find it. Prove it. Close it. |
+My main work is [OpenCTEM](https://github.com/openctemio), an open-source platform for continuous threat exposure management that you run yourself. It keeps track of what you own, finds what is exposed, tells you what to fix first, and closes a finding only when there is proof that the fix worked.
 
-### 🛡️ Focus
+**[Read the code](https://github.com/openctemio/openctem)** &nbsp;&nbsp; [Install it](https://docs.openctem.io) &nbsp;&nbsp; [Product](https://openctem.io)
 
-- **Offensive security:** web and API pentesting, red teaming, C2 tooling, AI and prompt-injection security
-- **Exposure management:** EASM, vulnerability intelligence (KEV, EPSS), attack paths, verified remediation
-- **AppSec:** SAST/SCA in CI, secure code review, deliberately vulnerable labs for training
-- **Building:** Go services, Next.js consoles, sensor fleets with signed jobs and mutual distrust
+[Exploop](https://github.com/exploopio) offers OpenCTEM as a managed service.
 
-### 🧰 Stack
+## Focus
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+- **Offensive security:** web and API pentesting, red teaming, C2 tooling, AI and prompt injection security
+- **Exposure management:** external attack surface, vulnerability intelligence (KEV, EPSS), attack paths, verified fixes
+- **Application security:** SAST and SCA in CI, secure code review, vulnerable labs for training
+- **Building:** Go services, Next.js consoles, sensor fleets with signed jobs
 
-### 📫 Find me
+I mostly use Go, TypeScript, Next.js, PostgreSQL, Python, Docker, Kubernetes, Ansible and Linux.
 
-[![Website](https://img.shields.io/badge/manhnv.com-0A1628?style=flat-square&logo=googlechrome&logoColor=white)](https://manhnv.com)
-[![OpenCTEM docs](https://img.shields.io/badge/docs.openctem.io-0D9488?style=flat-square&logo=readthedocs&logoColor=white)](https://docs.openctem.io)
+## Other projects
 
-<details>
-<summary>📊 GitHub stats</summary>
-<br>
+- **[corvid](https://github.com/0xmanhnv/corvid)** Go library for building AI agents. You decide which tools an agent may use. A maintained fork of [norma](https://github.com/Autumn-27/norma).
+- **[security-toolbox](https://github.com/0xmanhnv/security-toolbox)** Container image with common web security tools, each fixed to a checked version.
+- **[dotfiles](https://github.com/0xmanhnv/dotfiles)** My macOS and Linux setup, installed with one command.
 
-<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=0xmanhnv&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0A1628&title_color=14B8A6&icon_color=14B8A6&text_color=E5E7EB" height="160">
-<img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xmanhnv&langs_count=8&layout=compact&hide_border=true&bg_color=0A1628&title_color=14B8A6&text_color=E5E7EB" height="160">
+## Writing
 
-</details>
+I write in Vietnamese at [manhnv.com](https://manhnv.com).
+
+- [How my OSWE exam went](https://manhnv.com/i-passed-oswe-nguon-goc-va-suc-manh-tu-tin-va-su-co-gang), 2021
+- [A CTF write-up for the Year of the Snake](https://manhnv.com/giat-li-xi-ran-than-tai-cuc-hay-ctf-writeup), 2025
